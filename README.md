@@ -6,12 +6,6 @@
 Sou um estudante de 17 anos cursando Técnico em Desenvolvimento de Sistemas, em busca de uma oportunidade de estágio para aplicar meus conhecimentos e aprender na prática. Tenho interesse em desenvolvimento de software, programação e tecnologia, e estou motivado a contribuir com dedicação, responsabilidade e vontade de crescer na área. Meu objetivo é adquirir experiência profissional enquanto desenvolvo habilidades que me preparem para desafios maiores no futuro.
 
 
-##
-
-![Daniel Moraes's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=danielmoraes08&bg_color=000000&color=fff&line=464646&point=fff&area=true&hide_border=true)
-
-##
-
 ### Main Skills
 
 <img 
